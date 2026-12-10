@@ -1,0 +1,70 @@
+{
+  "at": "2026-12-10T12:55:50.927Z",
+  "results": [
+    {
+      "name": "standalone build loads the age gate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WASM SQLite backend starts in the browser",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no database failure notice shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sample listings are seeded locally",
+      "ok": true,
+      "detail": "3 cards"
+    },
+    {
+      "name": "profile images are embedded data URLs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "member can register in the standalone edition",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "request is stored in the local database",
+      "ok": true,
+      "detail": "NL-D317A9"
+    },
+    {
+      "name": "session and database persist across a reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "saved request is still there after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "administrator console works in the browser edition",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "the request is visible to the local administrator",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "other members cannot see the request",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught JavaScript errors in the standalone edition",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

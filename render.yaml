@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nightlink
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --omit=dev
+    startCommand: node src/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /data
+    disk:
+      name: nightlink-data
+      mountPath: /data
+      sizeGB: 1

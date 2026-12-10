@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Abstract artwork">
+  <defs>
+    <linearGradient id="line3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c084fc" stop-opacity=".9"/><stop offset="1" stop-color="#4c1d95" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="g1_3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#4c1d95" stop-opacity=".95"/><stop offset="1" stop-color="#4c1d95" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2_3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c084fc" stop-opacity=".9"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3_3" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity=".55"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur3" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="90"/>
+    </filter>
+    <filter id="grain3">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="shade3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07060b" stop-opacity=".15"/>
+      <stop offset=".62" stop-color="#07060b" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#07060b" stop-opacity=".95"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="#0f0a1f"/>
+  <g filter="url(#blur3)">
+    <ellipse cx="353.1" cy="323.1" rx="330" ry="330" fill="url(#g1_3)"/>
+    <ellipse cx="626.9" cy="563.1" rx="300" ry="300" fill="url(#g2_3)"/>
+    <ellipse cx="463.1" cy="766.9" rx="280" ry="280" fill="url(#g3_3)"/>
+    <ellipse cx="203.10000000000002" cy="793.1" rx="200" ry="220" fill="url(#g2_3)" opacity=".5"/>
+  </g>
+  <g opacity=".5"><circle cx="450.07993402844284" cy="559.9998580119945" r="213.10000000000002" fill="none" stroke="url(#line3)" stroke-width="1.6" opacity="0.55"/><circle cx="475.28722847503184" cy="541.5223326307677" r="303.1" fill="none" stroke="url(#line3)" stroke-width="0.7" opacity="0.45000000000000007"/><circle cx="477.24556167970553" cy="503.2572738841351" r="393.1" fill="none" stroke="url(#line3)" stroke-width="0.7" opacity="0.35000000000000003"/><circle cx="454.1544511254032" cy="480.38540031539134" r="483.1" fill="none" stroke="url(#line3)" stroke-width="0.7" opacity="0.25"/></g>
+  <rect x="0" y="0" width="900" height="1100" fill="url(#shade3)"/>
+  <rect x="0" y="0" width="900" height="1100" filter="url(#grain3)" opacity=".9"/>
+</svg>

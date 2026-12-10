@@ -1,0 +1,190 @@
+{
+  "at": "2026-12-10T12:43:53.369Z",
+  "results": [
+    {
+      "name": "age gate renders before the site",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "age gate closes and remembers the answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "homepage renders featured listings",
+      "ok": true,
+      "detail": "3 cards"
+    },
+    {
+      "name": "homepage hero headline present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "featured images load from /media",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "live listing count is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "discover lists published profiles",
+      "ok": true,
+      "detail": "9 results"
+    },
+    {
+      "name": "category filter narrows results",
+      "ok": true,
+      "detail": "Overnight, Overnight"
+    },
+    {
+      "name": "text search filters by location",
+      "ok": true,
+      "detail": " Lekki · Admiralty Way"
+    },
+    {
+      "name": "desktop layout active at 1440px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "profile detail shows availability and action",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no phone number or address is exposed on a public profile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "favouriting while signed out redirects to sign in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "member can create an account and is signed in",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "member can save a favourite",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "request is created with a reference",
+      "ok": true,
+      "detail": "NL-D2162D"
+    },
+    {
+      "name": "WhatsApp is offered but delivery is not claimed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "member sees only their own request with status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "favourites page lists the saved profile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "member can sign out",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "admin route is gated for anonymous visitors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first administrator can be initialised",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "overview loads live statistics",
+      "ok": true,
+      "detail": "9 / 1 / 1 / 0"
+    },
+    {
+      "name": "activity log records actions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "listings table shows all profiles",
+      "ok": true,
+      "detail": "9 rows"
+    },
+    {
+      "name": "publishing without recorded consent is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "listing is created once consent is recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "concierge sees the member request",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "request status advances through the workflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "member directory lists the registered member",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "administrator can update site settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audit log includes admin actions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "member sees the concierge note and new status",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile layout fits the viewport",
+      "ok": true,
+      "detail": "390px content in 390px viewport"
+    },
+    {
+      "name": "mobile menu opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown routes render a 404 page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught JavaScript errors during the journey",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
