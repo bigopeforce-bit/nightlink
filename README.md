@@ -8,6 +8,9 @@ administrator role — owns every listing, photo, availability window, request d
 member account. Members never publish listings, never upload photos, never reach admin
 functions, and never see another member's requests.
 
+**Live demo:** https://bigopeforce-bit.github.io/nightlink/ — the standalone edition, a real
+working application in each browser (see `DEPLOYMENT.md` for what that does and does not share).
+
 Nothing here is simulated. Registration, sessions, authorisation, image upload, request
 workflow, expiry, moderation, audit logging and the WhatsApp hand-off are real and covered
 by the automated suites in `tests/`.

@@ -17,7 +17,8 @@ const DIST = path.join(ROOT, 'dist');
 const SITE_DIR = process.env.SITE_DIR || DIST;
 const BASE_PATH = process.env.BASE_PATH || '';
 const PORT = Number(process.env.DEMO_PORT || 3210);
-const APP = `http://127.0.0.1:${PORT}${BASE_PATH}`;
+const REMOTE = process.env.APP_URL || '';
+const APP = REMOTE ? REMOTE.replace(/\/$/, '') : `http://127.0.0.1:${PORT}${BASE_PATH}`;
 const CDP_PORT = Number(process.env.CDP_PORT || 9334);
 const SHOTS = process.argv.includes('--shots');
 const SHOT_DIR = path.join(ROOT, 'docs', 'screenshots');
@@ -103,10 +104,13 @@ async function reload(cdp) {
 }
 
 async function main() {
-  if (!fs.existsSync(path.join(SITE_DIR, BASE_PATH, 'index.html'))) throw new Error('build missing — run node scripts/build-demo.js');
-  const site = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1', '--directory', SITE_DIR], { stdio: ['ignore', 'ignore', 'pipe'], detached: true });
-  site.stderr.on('data', () => {});
-  await sleep(1200);
+  if (!REMOTE && !fs.existsSync(path.join(SITE_DIR, BASE_PATH, 'index.html'))) throw new Error('build missing — run node scripts/build-demo.js');
+  let site = null;
+  if (!REMOTE) {
+    site = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1', '--directory', SITE_DIR], { stdio: ['ignore', 'ignore', 'pipe'], detached: true });
+    site.stderr.on('data', () => {});
+    await sleep(1200);
+  }
 
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'nl-chrome-'));
   const chrome = spawn('chromium', [
@@ -215,7 +219,7 @@ async function main() {
     check('no uncaught JavaScript errors in the standalone edition', serious.length === 0, serious.slice(0, 2).join(' | '));
   } finally {
     try { process.kill(-chrome.pid, 'SIGKILL'); } catch {}
-    try { process.kill(-site.pid, 'SIGKILL'); } catch {}
+    if (site) { try { process.kill(-site.pid, 'SIGKILL'); } catch {} }
     try { fs.rmSync(profile, { recursive: true, force: true }); } catch {}
   }
 
